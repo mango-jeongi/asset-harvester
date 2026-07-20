@@ -391,6 +391,11 @@ def main(args):
         image_encoder=cradio_model,
         image_processor=cradio_image_processor,
     ).to(dtype)
+    try:
+        pipeline.vae.enable_slicing()
+        print("   VAE slicing enabled to save VRAM")
+    except Exception:
+        pass
     print("   Pipeline created (image conditioning via c-radio)")
 
     print("\n Setting up data preprocessing...")

@@ -340,7 +340,7 @@ class SparseViewDiTCrossAttnProcessor:
             N = seq_len_q
             token_seq_len = [N * xsl for xsl in x_seq_len]
 
-            if self.use_manual_sdpa:
+            if True: # self.use_manual_sdpa:
                 out = self._block_diag_manual(
                     query,
                     key,
