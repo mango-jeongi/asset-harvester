@@ -92,6 +92,7 @@ ncore-clips/
 Thumbs.db
 
 # Misc
+GEMINI.md
 *.log
 *.bak
 *.tmp
