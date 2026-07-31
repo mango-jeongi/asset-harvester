@@ -76,6 +76,11 @@ outputs/
 
 # Data
 ncore-clips/
+data_samples/synthetic_drones/renders/
+data_samples/synthetic_drones/dataset/
+data_samples/synthetic_drones/_prototype_models/
+data_samples/synthetic_drones/raw_cad/*
+!data_samples/synthetic_drones/raw_cad/.gitkeep
 
 # IDE / editor
 .vscode/
