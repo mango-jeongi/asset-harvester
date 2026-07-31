@@ -2,6 +2,14 @@
 
 ## Cursor Cloud specific instructions
 
+### Branching workflow
+
+`agent/overnight-run` is the integration branch for agent work. All Cursor-generated
+branches (`cursor/...`) must **branch off `agent/overnight-run`** and **merge back into
+`agent/overnight-run`** when done — do not target `main` for day-to-day work. Open a PR
+to `main` only once the app is fully working. When creating PRs for `cursor/...`
+branches, set the base branch to `agent/overnight-run`.
+
 ### What this repo is
 
 Asset Harvester is an **NVIDIA GPU/CUDA batch ML pipeline** (image-to-3D Gaussian
